@@ -1,0 +1,9 @@
+{
+  "id": "excalidia",
+  "name": "Excalidia",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Editor Excalidraw integrado ao Obsidian.",
+  "author": "Júlio César",
+  "isDesktopOnly": false
+}
